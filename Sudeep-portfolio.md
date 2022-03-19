@@ -1,3 +1,6 @@
+# Table of content
+1.[title 1] (#heading-1)
+
 # heading 1
 ## Sub heading
 This is my documentation
